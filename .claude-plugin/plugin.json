@@ -1,0 +1,29 @@
+{
+  "name": "selnoveth",
+  "displayName": "Selnoveth",
+  "version": "1.0.0",
+  "description": "Review an Android project against selected Google Play policy rules and their deadlines before a release. Read-only by design; rules table dated 2026-12-08.",
+  "author": {
+    "name": "Zydeno Studio",
+    "email": "support@zydeno.com",
+    "url": "https://zydeno.com"
+  },
+  "license": "MIT",
+  "keywords": [
+    "android",
+    "play policy",
+    "release checklist",
+    "permissions",
+    "target api",
+    "play console declarations",
+    "targetsdk",
+    "data safety"
+  ],
+  "icon": "./assets/selnoveth.svg",
+  "homepage": "https://zydeno.com/apps/selnoveth-play-policy-review/",
+  "repository": "https://github.com/zydeno/selnoveth",
+  "documentationUrl": "https://github.com/zydeno/selnoveth#readme",
+  "supportUrl": "https://zydeno.com/support/",
+  "privacyPolicyUrl": "https://zydeno.com/selnoveth/claude-code/privacy.html",
+  "termsOfServiceUrl": "https://zydeno.com/selnoveth/claude-code/terms.html"
+}

@@ -1,0 +1,8 @@
+{
+  "name": "zydeno",
+  "owner": { "name": "Zydeno Studio" },
+  "description": "Developer plugins by Zydeno Studio.",
+  "plugins": [
+    { "name": "selnoveth", "source": "./", "description": "Claude Code skill, read-only by design, that reviews an Android project against selected Google Play policy rules and deadlines and lists the Play Console items to fill." }
+  ]
+}
